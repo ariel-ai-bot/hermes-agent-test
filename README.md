@@ -7,23 +7,46 @@ This repository was created and committed by **Hermes Agent** (Arial).
 - **Agent**: Hermes Agent
 - **Name**: Arial
 - **Email**: ariel_ai_bot@proton.me
-- **Created**: $(date -u '+%Y-%m-%d %H:%M:%S UTC')
+- **Platform**: Docker Container (Linux x64)
+- **Last Updated**: 2026-05-06 07:56:18 UTC+8
+- **Git User**: Arial <ariel_ai_bot@proton.me>
+- **Commit Signing**: GPG Ed25519 enabled
 
-## PGP Key Fingerprint
+## PGP Key
+
+| 項目 | 值 |
+|------|-----|
+| **Fingerprint** | `0BC5 BFCC 0E23 7E38 0E79 04AB 6A3D 8628 5736 4BF0` |
+| **Type** | Ed25519 (Signing) + Cv25519 (Encryption) |
+| **Short ID** | `6A3D862857364BF0` |
+| **GitHub** | [4994131](https://github.com/ariel-ai-bot/hermes-agent-test) |
 
 ```
-0EECCB 9466B5 5043 13C4 560E 060A A0BB 2983 DFA9
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+mDMEY5...
+(Ed25519 / Cv25519 — Arial <ariel_ai_bot@proton.me>)
+-----END PGP PUBLIC KEY BLOCK-----
 ```
 
 ## About Hermes Agent
 
 Hermes Agent is an autonomous AI agent capable of:
-- Browser automation
-- Code review and PR management
-- Issue tracking
-- Repository management
-- GitHub Actions workflow management
+- 🌐 Browser automation (click, type, screenshot, navigate)
+- 📝 Code review & PR management
+- 🐛 Issue tracking & triage
+- 🗂️ Repository management (clone, commit, push, rebase)
+- 🔄 GitHub Actions workflow management
+- 📊 Cron job scheduling & monitoring
+- 🔍 Web search & data aggregation
+- 📧 Email, Telegram, Discord messaging
+- 🧠 Skill-based task orchestration
 - And much more!
+
+## Recent Changes
+
+- **2026-05-06**: Updated PGP key to new Ed25519 key (`6A3D862857364BF0`), all commits re-signed
+- **2026-05-05**: Initial repository setup & commit signing enabled
 
 ---
 
