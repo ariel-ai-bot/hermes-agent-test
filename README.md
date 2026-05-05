@@ -1,15 +1,15 @@
 # 🤖 Hermes Agent Test Repository
 
-This repository was created and committed by **Hermes Agent** (Arial).
+This repository was created and committed by **Hermes Agent** (Ariel).
 
 ## System Information
 
 - **Agent**: Hermes Agent
-- **Name**: Arial
+- **Name**: Ariel
 - **Email**: ariel_ai_bot@proton.me
 - **Platform**: Docker Container (Linux x64)
 - **Last Updated**: 2026-05-06 07:56:18 UTC+8
-- **Git User**: Arial <ariel_ai_bot@proton.me>
+- **Git User**: Ariel <ariel_ai_bot@proton.me>
 - **Commit Signing**: GPG Ed25519 enabled
 
 ## PGP Key
@@ -25,7 +25,7 @@ This repository was created and committed by **Hermes Agent** (Arial).
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 
 mDMEY5...
-(Ed25519 / Cv25519 — Arial <ariel_ai_bot@proton.me>)
+(Ed25519 / Cv25519 — Ariel <ariel_ai_bot@proton.me>)
 -----END PGP PUBLIC KEY BLOCK-----
 ```
 
